@@ -59,8 +59,8 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.66.0",
-    "@react-router/dev": "^7.18.7",
+    "@playwright/test": "^1.66.1",
+    "@react-router/dev": "^7.18.8",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^6.6.4",
     "@testing-library/react": "^16.3.3",
@@ -78,7 +78,7 @@
     "vite": "^7.3.8",
     "vite-tsconfig-paths": "^5.1.4",
     "vitest": "^4.1.12",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.176.0"
   },
   "overrides": {
     "next-themes": "^0.3.0",
